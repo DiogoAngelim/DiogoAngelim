@@ -10,7 +10,7 @@ I work independently through [Naubly](https://www.naubly.com/) and with product 
 
 **Remote engineering · Project-based or ongoing engagements · Professional working English**
 
-[Portfolio](#portfolio) · [Client feedback](#client-feedback) · [Skills](#skills) · [Certifications](#certifications) · [Employment](#employment-history) · [LinkedIn](https://linkedin.com/in/diogoangelim) · [Codementor](https://www.codementor.io/@diogo_angelim?refer=badge)
+[Portfolio](#portfolio) · [Client feedback](#client-feedback) · [Skills](#skills) · [Certifications](#certifications) · [Employment](#employment-history) · [LinkedIn](https://br.linkedin.com/in/diogoangelim)
 
 ---
 
@@ -32,13 +32,13 @@ A selection of independent products, open-source tools, and historical agency wo
       <sub>Portfolio research and structured investment decisions</sub>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://neural-configuration-lab.vercel.app/">
+      <a href="./neural-configuration-lab.svg">
         <img src="./neural-configuration-lab.svg" alt="Neural Configuration Lab project preview" width="320"/>
       </a>
       <br/>
-      <strong><a href="https://neural-configuration-lab.vercel.app/">Neural Configuration Lab</a></strong>
+      <strong><a href="./neural-configuration-lab.svg">Neural Configuration Lab</a></strong>
       <br/>
-      <sub>Controlled neural-network experiments · <a href="https://neural-configuration-lab.vercel.app/">Live app ↗</a> · source available on request</sub>
+      <sub>Controlled neural-network experiments · source available on request</sub>
     </td>
   </tr>
 <tr>
@@ -65,33 +65,27 @@ A selection of independent products, open-source tools, and historical agency wo
 <table>
 <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://web.archive.org/web/20241001053257/https://webdifferent.com.au/">
-        <img src="./w2.gif" alt="Web Different agency website preview" width="320"/>
-      </a>
+      <a href="./w2.gif"><img src="./w2.gif" alt="Web Different agency website preview" width="320"/></a>
       <br/>
-      <strong><a href="https://web.archive.org/web/20241001053257/https://webdifferent.com.au/">Web Different</a></strong>
+      <strong>Web Different</strong>
       <br/>
-      <sub>Agency web platform · archived reference</sub>
+      <sub>Agency web platform · historical preview</sub>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://web.archive.org/web/20230326034929/https://myfreight.com.au/">
-        <img src="./myfreight.gif" alt="My Freight logistics website preview" width="320"/>
-      </a>
+      <a href="./myfreight.gif"><img src="./myfreight.gif" alt="My Freight logistics website preview" width="320"/></a>
       <br/>
-      <strong><a href="https://web.archive.org/web/20230326034929/https://myfreight.com.au/">My Freight</a></strong>
+      <strong>My Freight</strong>
       <br/>
-      <sub>Logistics platform · archived reference</sub>
+      <sub>Logistics platform · historical preview</sub>
     </td>
   </tr>
 <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://web.archive.org/web/20220301044510/https://blitzmdesign.com.au/">
-        <img src="./blitz-2.0.gif" alt="Blitz Design 2.0 website preview" width="320"/>
-      </a>
+      <a href="./blitz-2.0.gif"><img src="./blitz-2.0.gif" alt="Blitz Design 2.0 website preview" width="320"/></a>
       <br/>
-      <strong><a href="https://web.archive.org/web/20220301044510/https://blitzmdesign.com.au/">Blitz Design 2.0</a></strong>
+      <strong>Blitz Design 2.0</strong>
       <br/>
-      <sub>Design studio platform · archived reference</sub>
+      <sub>Design studio platform · historical preview</sub>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://codepen.io/digelim/pen/wbOggK">
@@ -105,13 +99,11 @@ A selection of independent products, open-source tools, and historical agency wo
   </tr>
 <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://web.archive.org/web/20200811001303/https://www.prophecy.io/product-page">
-        <img src="./prophecy.png" alt="Prophecy product page preview" width="320"/>
-      </a>
+      <a href="./prophecy.png"><img src="./prophecy.png" alt="Prophecy product page preview" width="320"/></a>
       <br/>
-      <strong><a href="https://web.archive.org/web/20200811001303/https://www.prophecy.io/product-page">Prophecy</a></strong>
+      <strong>Prophecy</strong>
       <br/>
-      <sub>Product marketing page · archived reference</sub>
+      <sub>Product marketing page · historical preview</sub>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://b2bsoftwareadvisors.com/">
@@ -140,15 +132,15 @@ The repository documents explicit operation contracts, idempotency and replay sa
 
 ### [HTML to Gutenberg — editable WordPress blocks](https://github.com/DiogoAngelim/html-to-gutenberg)
 
-A reusable developer tool for turning HTML into editable Gutenberg blocks, including content and preview workflows. Public package distribution can be checked in [npm download statistics](https://www.npmjs.com/package/html-to-gutenberg). Downloads are not equivalent to unique users or client outcomes.
+A reusable developer tool for turning HTML into editable Gutenberg blocks, including content and preview workflows. Public package distribution can be checked in the [npm publisher profile](https://www.npmjs.com/~digelim). Downloads are not equivalent to unique users or client outcomes.
 
 **Evidence:** inspectable source and publicly measurable package downloads.
 
-### [Neural Configuration Lab — reproducible ML experimentation](https://neural-configuration-lab.vercel.app/)
+### Neural Configuration Lab — reproducible ML experimentation
 
 A controlled experimentation tool for numeric tabular classification and regression, with bounded candidate search, train/validation/test separation, seeded runs, task-appropriate metrics, naive baselines, and exportable reports.
 
-**Evidence:** live application and documented experiment workflows. Synthetic benchmarks demonstrate the workflow, not improved predictive performance on real-world data.
+**Evidence:** project preview and documented experiment workflows; public live demo is not currently linked. Synthetic benchmarks demonstrate the workflow, not improved predictive performance on real-world data.
 
 ### [AlgAI — learning and explanation workflows](https://github.com/DiogoAngelim/algai-landing)
 
@@ -208,14 +200,14 @@ Selected historical client reviews from my professional profile records. These a
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://www.credential.net/58930281-2568-48db-a5df-a85e40244d6e?record_view=true"><img src="./codeable.png" width="200" alt="Codeable WordPress Expert credential"/></a><br/>
+      <a href="./codeable.png"><img src="./codeable.png" width="200" alt="Codeable WordPress Expert credential"/></a><br/>
       <strong>Codeable WordPress Expert</strong><br/>
-      <a href="https://www.credential.net/58930281-2568-48db-a5df-a85e40244d6e?record_view=true">Verify credential</a>
+      <a href="./codeable.png">View credential</a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://www.coursera.org/account/accomplishments/verify/5TLHGJPFYLGR"><img src="./machine-learning.png" width="200" alt="Coursera Machine Learning certificate"/></a><br/>
+      <a href="./machine-learning.png"><img src="./machine-learning.png" width="200" alt="Coursera Machine Learning certificate"/></a><br/>
       <strong>Machine Learning</strong><br/>
-      Coursera · <a href="https://www.coursera.org/account/accomplishments/verify/5TLHGJPFYLGR">Verify certificate</a>
+      Coursera · <a href="./machine-learning.png">View certificate</a>
     </td>
   </tr>
   <tr>
@@ -226,7 +218,7 @@ Selected historical client reviews from my professional profile records. These a
   </tr>
 </table>
 
-**Professional platform:** [Codementor profile](https://www.codementor.io/@diogo_angelim?refer=badge). External project recognition is listed under Selected engineering work; it is not a certification.
+**Professional platform:** Codementor (@diogo_angelim). External project recognition is listed under Selected engineering work; it is not a certification.
 
 ## Employment history
 
@@ -264,8 +256,8 @@ Academic studies (degrees not claimed):
 
 I take scoped engineering problems, backend/integration improvements, and selected ongoing collaborations through [Naubly](https://www.naubly.com/). Engagement scope, availability, and indicative commercial pricing are discussed there; job-market compensation preferences are separate from client-service rates.
 
-**[Discuss an engineering challenge](https://www.naubly.com/#contact)** · [Email hello@naubly.com](mailto:hello@naubly.com) · [View professional credential](https://www.credential.net/58930281-2568-48db-a5df-a85e40244d6e?record_view=true)
+**[Discuss an engineering challenge](https://www.naubly.com/#contact)** · [Email hello@naubly.com](mailto:hello@naubly.com) · [View professional credentials](#certifications)
 
 *Evidence note: independent repositories demonstrate implemented functionality; client outcomes and historical experience may be owner-attested; external citations are linked where available. I do not present prototypes as verified commercial deployments or download counts as customer counts.*
 
-[LinkedIn](https://linkedin.com/in/diogoangelim) · [Codementor](https://www.codementor.io/@diogo_angelim?refer=badge) · [GitHub](https://github.com/DiogoAngelim)
+[LinkedIn](https://br.linkedin.com/in/diogoangelim) · [GitHub](https://github.com/DiogoAngelim)
